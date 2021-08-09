@@ -5,6 +5,7 @@
 - [[특정 유저가 좋아요 누른 타임라인 읽기]]
 
 ## 게시글
+* 왜 eevee action/index.js의 axios는 '/document/'인데 CIAPI src/route.js는 '/documents/'인가?
 - [[게시글 생성]]
 - [[게시글 읽기]]
 - [[게시글 이어쓰기]]
