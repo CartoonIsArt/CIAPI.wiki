@@ -1,5 +1,5 @@
-## 게시글 좋아요 삭제
-- Method : DELETE
+## 게시글 좋아요 삭제(감소)
+- Method : PATCH
 - URL : /document/:id/likeIt
 - Content-Type : application/json; charset=utf-8
 
@@ -11,7 +11,7 @@
 
 예제
 ```
-http DELETE https://:your-site/document/5/likeIt
+http PATCH https://:your-site/document/5/likeIt
 ```
 ## Response
 
